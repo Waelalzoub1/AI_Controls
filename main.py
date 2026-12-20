@@ -9,12 +9,12 @@ model = "qwen3:14b"
 
 try:
     # sys prompt
-    with open("file.json", "r", encoding='utf-8') as f:
+    with open("sys_prompt.json", "r", encoding='utf-8') as f:
         system_prompt = f.read()
 
 except FileNotFoundError as e:
     print(f"file not found: {e}\nwill create them instead...")
-    with open("file.json", "w") as f:
+    with open("sys_prompt.json", "w") as f:
         json.dump([], f, indent=2)
 
 

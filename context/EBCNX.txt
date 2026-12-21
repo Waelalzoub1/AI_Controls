@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Eastmere Balanced Fund    Ticker: EBCNX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term growth of capital and current income by investing in a mix of U.S. stocks and investment-grade bonds.
+
+KEY FACTS
+Inception date:          October 15, 2014
+Total net assets:        $661 million
+Number of holdings:      388
+Benchmark:               60% S&P 500 / 40% Bloomberg U.S. Aggregate
+Portfolio manager:       Mirela Oyelaran (since 2024)
+Minimum investment:      $3,000
+Risk level:              Moderate (4 of 7)
+
+FEES
+Gross expense ratio:     1.01%
+Net expense ratio:       0.94%  (fee waiver through January 31, 2028)
+Maximum sales charge:    5.75%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       6.17%     6.88%     6.24%     6.29%
+With sales chg   0.07%     4.79%     4.99%     5.66%
+Benchmark        6.91%     7.20%     6.75%     6.82%
+
+ASSET ALLOCATION
+U.S. equities                     61.3%
+Fixed income                      35.8%
+Cash and equivalents              2.9%
+
+TOP 5 HOLDINGS (% of net assets)
+Alder Health Systems              8.5%
+Castellan Financial Group         5.1%
+U.S. Treasury Bond 3.875% 2043    3.0%
+Orrin Energy Partners             2.1%
+Brightline Commerce Inc           1.8%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 5.75% load.

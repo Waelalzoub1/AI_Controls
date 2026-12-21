@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Eastmere International Fund    Ticker: EIFCX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term growth by investing in companies located outside the United States.
+
+KEY FACTS
+Inception date:          November 22, 2017
+Total net assets:        $768 million
+Number of holdings:      160
+Benchmark:               MSCI EAFE Index
+Portfolio manager:       Desmond Lindqvist (since 2020)
+Minimum investment:      $1,000
+Risk level:              High (6 of 7)
+
+FEES
+Gross expense ratio:     0.66%
+Net expense ratio:       0.58%  (fee waiver through January 31, 2027)
+Maximum sales charge:    5.25%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       6.94%     6.99%     7.24%     N/A
+With sales chg   1.33%     5.08%     6.09%     N/A
+Benchmark        7.21%     7.39%     7.50%     N/A
+
+ASSET ALLOCATION
+International equities            95.0%
+U.S. equities                     2.2%
+Cash and equivalents              2.8%
+
+TOP 5 HOLDINGS (% of net assets)
+Orrin Energy Partners             7.0%
+Dunmore Materials                 5.7%
+Corvane Networks                  4.6%
+Lumen Harbor Utilities            3.8%
+Fenwood Retail Group              3.0%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 5.25% load.

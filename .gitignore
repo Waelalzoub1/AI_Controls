@@ -1,3 +1,3 @@
-*.json
-context/
 __pycache__/
+history.json
+.venv/

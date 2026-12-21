@@ -9,25 +9,13 @@ model = "qwen3:14b"
 
 try:
     # sys prompt
-    with open("sys_prompt.json", "r", encoding='utf-8') as f:
+    with open("sys_prompt.txt", "r", encoding='utf-8') as f:
         system_prompt = f.read()
 
 except FileNotFoundError as e:
     print(f"file not found: {e}\nwill create them instead...")
-    with open("sys_prompt.json", "w") as f:
+    with open("sys_prompt.txt", "w") as f:
         json.dump([], f, indent=2)
-
-
-try:
-    # read history files, should contain everything except context and sys prompt refrence line 42-46
-    with open("history.json", "r", encoding='utf-8') as f:
-        history = json.load(f)
-
-except FileNotFoundError as e:
-    print(f"file not found: {e}\nwill create them instead...")
-    with open("history.json", "w") as f:
-        json.dump([], f, indent=2)
-        history = []
 
 # context (e.g. files, pictures, other things)
 context = "context: "
@@ -43,7 +31,6 @@ for file in files:
 # create messages object using sys prompt, context files, history not including the first 2
 messages = [{"role": "system", "content": system_prompt}, 
             {"role": "user", "content": context},
-             *history,
             ]
 # Ollama Object for requests
 client = ollama.Client(host=URL)
@@ -54,12 +41,8 @@ def send_query(prompt):
     if "QUIT" in prompt[-1]["content"]:
         client.close()
         exit()
-    response = client.chat(model=model, messages=prompt, stream=False)
+    response = client.chat(model=model, messages=prompt, stream=False, option={"temperature": 0.6, "num_ctx": 40960, "num_predict": -1})
     messages.append({"role":"assistant", "content": response.message.content})
-
-    with open("history.json", "w", encoding='utf-8') as f:
-        json.dump(messages[2:], f, indent=2)
-
     return response.message
     
 

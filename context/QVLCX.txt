@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Quillon Value Fund    Ticker: QVLCX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term capital appreciation by investing in U.S. companies believed to be undervalued.
+
+KEY FACTS
+Inception date:          May 9, 2013
+Total net assets:        $805 million
+Number of holdings:      410
+Benchmark:               Russell 1000 Value Index
+Portfolio manager:       Colette Moreau (since 2020)
+Minimum investment:      $1,000
+Risk level:              Moderately high (5 of 7)
+
+FEES
+Gross expense ratio:     0.75%
+Net expense ratio:       0.65%  (fee waiver through January 31, 2028)
+Maximum sales charge:    4.5%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       11.93%    9.07%     8.20%     8.12%
+With sales chg   6.89%     7.41%     7.21%     7.62%
+Benchmark        12.57%    9.68%     8.79%     8.85%
+
+ASSET ALLOCATION
+U.S. equities                     93.3%
+International equities            2.0%
+Cash and equivalents              4.7%
+
+TOP 5 HOLDINGS (% of net assets)
+Alder Health Systems              5.6%
+Halvard Industrial                5.4%
+Castellan Financial Group         1.9%
+Fenwood Retail Group              1.6%
+Northfield Software Corp          1.6%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 4.5% load.

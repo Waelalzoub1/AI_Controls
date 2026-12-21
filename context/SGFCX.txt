@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Stonemill Growth Fund    Ticker: SGFCX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term capital appreciation by investing primarily in large U.S. growth companies.
+
+KEY FACTS
+Inception date:          January 22, 2020
+Total net assets:        $360 million
+Number of holdings:      336
+Benchmark:               Russell 1000 Growth Index
+Portfolio manager:       Colette Whitlock (since 2024)
+Minimum investment:      $1,000
+Risk level:              High (6 of 7)
+
+FEES
+Gross expense ratio:     1.09%
+Net expense ratio:       1.03%  (fee waiver through January 31, 2028)
+Maximum sales charge:    5.75%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       9.28%     11.69%    11.49%    N/A
+With sales chg   3.00%     9.51%     10.18%    N/A
+Benchmark        9.88%     12.35%    11.96%    N/A
+
+ASSET ALLOCATION
+U.S. equities                     92.3%
+International equities            3.2%
+Cash and equivalents              4.5%
+
+TOP 5 HOLDINGS (% of net assets)
+Dunmore Materials                 7.9%
+Kestrel Payments Group            4.8%
+Alder Health Systems              3.7%
+Sable Creek Foods                 1.9%
+Corvane Networks                  1.9%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 5.75% load.

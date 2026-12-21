@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Calder Point Small Cap Fund    Ticker: CPSCX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks capital appreciation by investing in small U.S. companies.
+
+KEY FACTS
+Inception date:          September 19, 2019
+Total net assets:        $6.68 billion
+Number of holdings:      54
+Benchmark:               Russell 2000 Index
+Portfolio manager:       Naoko Abara (since 2020)
+Minimum investment:      $2,500
+Risk level:              High (6 of 7)
+
+FEES
+Gross expense ratio:     0.67%
+Net expense ratio:       0.6%  (fee waiver through January 31, 2027)
+Maximum sales charge:    5.25%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       5.10%     8.97%     8.59%     N/A
+With sales chg   -0.42%    7.03%     7.43%     N/A
+Benchmark        5.52%     9.40%     9.32%     N/A
+
+ASSET ALLOCATION
+U.S. equities                     93.7%
+International equities            1.6%
+Cash and equivalents              4.7%
+
+TOP 5 HOLDINGS (% of net assets)
+Sable Creek Foods                 7.9%
+Tolliver Biosciences              6.9%
+Halvard Industrial                6.1%
+Pallister Aerospace               5.8%
+Alder Health Systems              4.8%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 5.25% load.

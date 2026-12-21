@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Copperline Growth Fund    Ticker: CGKUX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term capital appreciation by investing primarily in large U.S. growth companies.
+
+KEY FACTS
+Inception date:          June 23, 2009
+Total net assets:        $323 million
+Number of holdings:      92
+Benchmark:               Russell 1000 Growth Index
+Portfolio manager:       Mirela Lindqvist (since 2012)
+Minimum investment:      $3,000
+Risk level:              High (6 of 7)
+
+FEES
+Gross expense ratio:     0.52%
+Net expense ratio:       0.48%  (fee waiver through January 31, 2027)
+Maximum sales charge:    3.75%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       13.03%    10.10%    9.96%     11.51%
+With sales chg   8.79%     8.71%     9.12%     11.08%
+Benchmark        13.80%    10.26%    10.19%    12.03%
+
+ASSET ALLOCATION
+U.S. equities                     93.1%
+International equities            3.1%
+Cash and equivalents              3.8%
+
+TOP 5 HOLDINGS (% of net assets)
+Kestrel Payments Group            6.9%
+Meridian Rail Holdings            6.7%
+Vantor Semiconductor              5.8%
+Dunmore Materials                 2.7%
+Northfield Software Corp          2.3%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 3.75% load.

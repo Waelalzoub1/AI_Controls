@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Verandale Growth Fund    Ticker: VGDQX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term capital appreciation by investing primarily in large U.S. growth companies.
+
+KEY FACTS
+Inception date:          January 22, 2008
+Total net assets:        $9.40 billion
+Number of holdings:      266
+Benchmark:               Russell 1000 Growth Index
+Portfolio manager:       Colette Varga (since 2024)
+Minimum investment:      $2,500
+Risk level:              High (6 of 7)
+
+FEES
+Gross expense ratio:     0.53%
+Net expense ratio:       0.44%  (fee waiver through January 31, 2028)
+Maximum sales charge:    3.75%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       10.64%    11.23%    10.65%    9.94%
+With sales chg   6.49%     9.82%     9.81%     9.52%
+Benchmark        11.37%    11.85%    11.06%    10.54%
+
+ASSET ALLOCATION
+U.S. equities                     96.5%
+International equities            2.5%
+Cash and equivalents              1.0%
+
+TOP 5 HOLDINGS (% of net assets)
+Fenwood Retail Group              7.7%
+Alder Health Systems              7.1%
+Halvard Industrial                6.9%
+Ilex Therapeutics                 6.4%
+Pallister Aerospace               3.0%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 3.75% load.

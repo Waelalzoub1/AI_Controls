@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Verandale Core Bond Fund    Ticker: VCBJX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks current income consistent with preservation of capital by investing in investment-grade U.S. bonds.
+
+KEY FACTS
+Inception date:          July 15, 2020
+Total net assets:        $3.87 billion
+Number of holdings:      182
+Benchmark:               Bloomberg U.S. Aggregate Bond Index
+Portfolio manager:       Samuel Lindqvist (since 2020)
+Minimum investment:      $2,500
+Risk level:              Low to moderate (3 of 7)
+
+FEES
+Gross expense ratio:     0.75%
+Net expense ratio:       0.63%  (fee waiver through January 31, 2027)
+Maximum sales charge:    4.5%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       2.91%     2.96%     3.51%     N/A
+With sales chg   -1.72%    1.39%     2.56%     N/A
+Benchmark        3.24%     3.36%     4.18%     N/A
+
+ASSET ALLOCATION
+Fixed income                      96.7%
+U.S. equities                     1.0%
+Cash and equivalents              2.3%
+
+TOP 5 HOLDINGS (% of net assets)
+Fannie Mae 5.00% 2053             7.8%
+U.S. Treasury Bond 3.875% 2043    6.1%
+Lumen Harbor Utilities 4.45% 2038 5.6%
+Halvard Industrial 5.10% 2035     5.2%
+U.S. Treasury Note 4.25% 2034     2.1%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 4.5% load.

@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Eastmere Equity Income Fund    Ticker: EEIMX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks current income and long-term growth by investing in dividend-paying U.S. stocks.
+
+KEY FACTS
+Inception date:          February 8, 2018
+Total net assets:        $700 million
+Number of holdings:      414
+Benchmark:               S&P 500 Index
+Portfolio manager:       Naoko Oyelaran (since 2020)
+Minimum investment:      $1,000
+Risk level:              Moderately high (5 of 7)
+
+FEES
+Gross expense ratio:     0.57%
+Net expense ratio:       0.52%  (fee waiver through January 31, 2028)
+Maximum sales charge:    3.75%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       11.63%    7.29%     7.04%     N/A
+With sales chg   7.44%     5.93%     6.22%     N/A
+Benchmark        12.35%    7.77%     7.78%     N/A
+
+ASSET ALLOCATION
+U.S. equities                     91.8%
+Fixed income                      4.4%
+Cash and equivalents              3.8%
+
+TOP 5 HOLDINGS (% of net assets)
+Northfield Software Corp          7.0%
+Tolliver Biosciences              6.8%
+Corvane Networks                  5.3%
+Ilex Therapeutics                 5.2%
+Alder Health Systems              2.6%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 3.75% load.

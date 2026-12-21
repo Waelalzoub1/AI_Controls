@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Copperline Balanced Fund    Ticker: CBBGX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term growth of capital and current income by investing in a mix of U.S. stocks and investment-grade bonds.
+
+KEY FACTS
+Inception date:          December 25, 2013
+Total net assets:        $718 million
+Number of holdings:      334
+Benchmark:               60% S&P 500 / 40% Bloomberg U.S. Aggregate
+Portfolio manager:       Samuel Ishikawa (since 2013)
+Minimum investment:      $2,500
+Risk level:              Moderate (4 of 7)
+
+FEES
+Gross expense ratio:     1.0%
+Net expense ratio:       0.92%  (fee waiver through January 31, 2028)
+Maximum sales charge:    4.5%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       9.72%     7.83%     6.22%     7.64%
+With sales chg   4.78%     6.19%     5.25%     7.15%
+Benchmark        10.05%    8.29%     6.66%     7.94%
+
+ASSET ALLOCATION
+U.S. equities                     57.4%
+Fixed income                      39.3%
+Cash and equivalents              3.3%
+
+TOP 5 HOLDINGS (% of net assets)
+Orrin Energy Partners             4.2%
+U.S. Treasury Note 3.50% 2030     3.0%
+Kestrel Payments Group            2.6%
+Halvard Industrial                2.6%
+Vantor Semiconductor              2.1%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 4.5% load.

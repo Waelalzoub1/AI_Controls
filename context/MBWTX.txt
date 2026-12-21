@@ -1,0 +1,42 @@
+SYNTHETIC DOCUMENT - FOR TESTING ONLY - NOT A REAL FUND
+
+Marrowgate Balanced Fund    Ticker: MBWTX
+Fact Sheet as of September 30, 2026    Share class: A
+
+OBJECTIVE
+Seeks long-term growth of capital and current income by investing in a mix of U.S. stocks and investment-grade bonds.
+
+KEY FACTS
+Inception date:          April 25, 2021
+Total net assets:        $3.01 billion
+Number of holdings:      288
+Benchmark:               60% S&P 500 / 40% Bloomberg U.S. Aggregate
+Portfolio manager:       Naoko Castaneda (since 2024)
+Minimum investment:      $1,000
+Risk level:              Moderate (4 of 7)
+
+FEES
+Gross expense ratio:     0.42%
+Net expense ratio:       0.31%  (fee waiver through January 31, 2027)
+Maximum sales charge:    5.25%
+
+AVERAGE ANNUAL TOTAL RETURNS (as of September 30, 2026)
+                 1 yr      3 yr      5 yr      10 yr
+Fund (NAV)       6.39%     7.69%     8.45%     N/A
+With sales chg   0.80%     5.77%     7.29%     N/A
+Benchmark        6.84%     8.28%     8.66%     N/A
+
+ASSET ALLOCATION
+U.S. equities                     61.0%
+Fixed income                      34.7%
+Cash and equivalents              4.3%
+
+TOP 5 HOLDINGS (% of net assets)
+Alder Health Systems              4.6%
+Halvard Industrial                4.5%
+U.S. Treasury Note 4.25% 2034     3.4%
+U.S. Treasury Note 3.50% 2030     3.2%
+Northfield Software Corp          2.8%
+
+Past performance does not guarantee future results. Returns with
+sales charge reflect the maximum 5.25% load.

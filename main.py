@@ -1,27 +1,26 @@
 import ollama
 import json
 from pathlib import Path
-
-# API parameters:
-URL = "100.78.222.115"
-model = "qwen3:14b"
+from config import *
 
 try:
     # sys prompt
     with open("sys_prompt.txt", "r", encoding='utf-8') as f:
-        system_prompt = f.read()
+        system_prompt = f.read().strip()
 
 except FileNotFoundError as e:
     print(f"file not found: {e}\nwill create them instead...")
     with open("sys_prompt.txt", "w") as f:
-        json.dump([], f, indent=2)
         print("Please fill in the system prompt before using the tool.")
         exit()
+
+if not system_prompt:
+    raise SystemExit("sys_prompt.txt is empty. Refusing to start without a system prompt.")
 
 # context (e.g. files, pictures, other things)
 context = "context: "
 # list context files
-files = [p.name for p in Path('./context/').iterdir() if p.is_file()]
+files = sorted(p.name for p in Path('context').iterdir() if p.suffix == ".txt")
 
 # read context files and add them to var(context)
 for file in files:
@@ -30,14 +29,14 @@ for file in files:
 
 
 # Ollama Object for requests
-client = ollama.Client(host=URL)
+client = ollama.Client(host=HOST)
 
 # main method
 def send_query(prompt):
-    if "QUIT" == prompt[-1]["content"]:
-        client.close()
-        exit()
-    response = client.chat(model=model, messages=prompt, stream=False, options={"temperature": 0.6, "num_ctx": 40960, "num_predict": -1})
+    message = [{"role": "system", "content": system_prompt + "\n\n" + context},
+        {"role": "user", "content": prompt},
+    ]
+    response = client.chat(model=MODEL, messages=message, stream=False, options=OPTIONS)
     return response.message
 
 

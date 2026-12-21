@@ -1,11 +1,11 @@
 """Generate synthetic fund fact sheets and a matching answer key from a seed.
 
 Usage:
-    python generate_sheets.py                  # 10 funds, seed 42
+    python generate_sheets.py                  # 15 funds, seed 42
     python generate_sheets.py --count 100 --seed 7
 
 The same count and seed always produce the same sheets. Output goes to
-fact_sheets/ (one .txt per fund) and answer_key.json, next to this script.
+context/ (one .txt per fund) and answer_key.json, next to this script.
 answer_key.json also records the seed and which funds carry which trap.
 """
 import argparse
@@ -256,7 +256,7 @@ def render(fund):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("--count", type=int, default=10)
+    parser.add_argument("--count", type=int, default=15)
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 

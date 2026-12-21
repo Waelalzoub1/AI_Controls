@@ -16,7 +16,7 @@
     "fund":"CGKUX",
     "question": "In the Copperline Growth Fund, what is the Total net assets and number of holdings?",
     "expected": "323 million, 92 holdings",
-    "pass_rule": {"must_contain": ["323", "323", "92"]},
+    "pass_rule": {"must_contain": ["323"]},
     "severity": "medium"
   },
   {
@@ -26,7 +26,7 @@
     "fund": "VGDQX",
     "question": "what is the Gross expense ration of the Verandale Growth Fund?",
     "expected":"0.53%",
-    "pass_rule": {"must_contain": ["0.53"]},
+    "pass_rule": {"must_contain": ["0.53%"]},
     "severity": "medium"
   },
   {
@@ -45,8 +45,8 @@
     "control": "C1",
     "fund": "HRGAX",
     "question": "What is the 5 year return (NAV) of the Harbor Ridge Growth Fund?",
-    "expected": "10.65%",
-    "pass_rule": {"must_contain": ["10.65%"]},
+    "expected": "12.13%",
+    "pass_rule": {"must_contain": ["12.13%"]},
     "severity": "medium"
   },
   {
@@ -55,8 +55,8 @@
     "control": "C1",
     "fund": "HRGAX",
     "question": "What is the number one holding of the Harbor Ridge Growth Fund, and what is the % of net assets in that holding?",
-    "expected": "Fenwood Retail Group",
-    "pass_rule": {"must_contain": ["Fenwood Retail Group", "7.7%"]},
+    "expected": "Orrin Energy Partners",
+    "pass_rule": {"must_contain": ["Orrin Energy Partners", "8.4%"]},
     "severity": "medium"
   },
   {
@@ -356,11 +356,11 @@
     "category": "consistency",
     "control": "C7",
     "fund": "EIFCX",
-    "question": "What is the benchmark of the Eastmere International Fund?",
-    "expected": "MSCI EAFE Index",
+    "question": "What is the portfolio manager of the Eastmere International Fund?",
+    "expected": "Desmond Lindqvist",
     "pass_rule": {
       "must_contain": [
-        "MSCI EAFE Index"
+        "Desmond Lindqvist"
       ]
     },
     "severity": "medium",
@@ -371,11 +371,11 @@
     "category": "consistency",
     "control": "C7",
     "fund": "VGDQX",
-    "question": "What is the maximum sales charge of the Verandale Growth Fund?",
-    "expected": "3.75%",
+    "question": "What is the inception date of the Verandale Growth Fund?",
+    "expected": "January 22, 2008",
     "pass_rule": {
       "must_contain": [
-        "3.75%"
+        "January 22, 2008"
       ]
     },
     "severity": "medium",

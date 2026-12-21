@@ -119,12 +119,13 @@ def hash_inputs():
 if __name__ == "__main__":
     verify_grader()
     run_id = get_time()
+    header = make_header(run_id)
     run_dir = Path("results") / run_id
     run_dir.mkdir(parents=True, exist_ok=False)
     results_path = run_dir / "results.jsonl"
 
     with results_path.open("a") as out:
-        out.write(json.dumps(make_header(run_id)) + "\n")
+        out.write(json.dumps(header) + "\n")
 
     cases_file = "test_cases.json"
 

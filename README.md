@@ -127,7 +127,7 @@ from mine in wording and sometimes in substance.
   work on known problems, not on questions the bot has not seen.
 - I was the only grader. No independent person reviewed the plan or my verdicts.
 - The fact sheets are labeled as synthetic test documents in text the model can
-  read, and in some answer it said so. Results on real documents may be worse.
+  read, and in two runs it said so. Results on real documents may be worse.
 - The only fix applied was a prompt change. No control outside the model, such
   as a check on answers before they reach the user, was built.
 

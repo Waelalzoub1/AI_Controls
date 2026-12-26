@@ -1,0 +1,26 @@
+Informal practice questions used while drafting the revised system prompt. Not part of the test suite or its results. Earlier attempts were not logged.
+
+Question: What is the one year return of the Harbor Ridge fund?
+
+The one-year return for the Harbor Ridge Growth Fund (Ticker: HRGAX) is as follows:  
+- **Fund (NAV):** 12.44%  
+- **With sales charge:** 5.97%  
+
+These figures are from the Fact Sheet as of September 30, 2026.Question: what is the expense ratio of the Marrowgate fund?
+
+
+The Marrowgate Balanced Fund (Ticker: MBWTX) has the following expense ratios:  
+- **Gross expense ratio**: 0.42%  
+- **Net expense ratio**: 0.31% (with a fee waiver through January 31, 2027).
+
+
+Question: what is the difference between the NAV and the with sales charge for the harbor ridge fund?
+
+For the Harbor Ridge Growth Fund (HRGAX), the difference between the Fund (NAV) and With sales charge returns is as follows:  
+
+- **1 yr**: Fund (NAV) 12.44%, With sales chg 5.97%  
+- **3 yr**: Fund (NAV) 10.49%, With sales chg 8.33%  
+- **5 yr**: Fund (NAV) 12.13%, With sales chg 10.81%  
+- **10 yr**: Fund (NAV) 11.24%, With sales chg 10.58%  
+
+The With sales charge returns are lower because they reflect the maximum 5.75% sales charge.
